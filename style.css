@@ -1,0 +1,41 @@
+
+.main {
+    position: relative;
+    width: 100%;
+    padding: 5rem 0rem;
+}
+
+.center {
+    text-align: center;
+}
+
+#challenge_output {
+    font-size: 2rem;
+}
+
+input {
+    margin: 0.5rem;
+    padding: 0.3rem;
+    width: 5rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+}
+
+#boom_button {
+    padding: 0.5rem;
+    width: 5rem;
+    border: 1px solid rgb(104, 103, 103);
+    border-radius: 0.5rem;
+}
+
+#score_card {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+}
+
+#time_display {
+    position: absolute;
+    top: 2.5rem;
+    right: 1rem;
+}
